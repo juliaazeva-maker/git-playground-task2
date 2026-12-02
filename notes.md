@@ -1,10 +1,9 @@
 # Lesson 2 — let Claude write the commit message
 
-> Note: Yulia asked Claude to do this task, so Claude made the fix and wrote this file, including the "quick" message below.
 
 ## Quick message (the one you'd dash off)
 
-fix search
+search finds partial words
 
 ## Claude's commit message
 
